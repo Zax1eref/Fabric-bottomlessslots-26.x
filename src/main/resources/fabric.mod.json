@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "endless-stacks",
+  "version": "${version}",
+  "name": "Endless Stacks",
+  "description": "One slot holds up to a billion of the same item.",
+  "authors": ["Zax1eref"],
+  "license": "CC0-1.0",
+  "icon": "assets/endless-stacks/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": ["net.anas.endlessstacks.EndlessStacksClient"]
+  },
+  "mixins": ["endless-stacks.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

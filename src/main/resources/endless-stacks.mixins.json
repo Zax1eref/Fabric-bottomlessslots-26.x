@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "package": "net.anas.endlessstacks.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AbstractContainerMenuMixin",
+    "AnvilMenuMixin",
+    "ContainerMixin",
+    "ContainersMixin",
+    "ExtraCodecsMixin",
+    "ItemEntityMixin",
+    "ItemInstanceMixin",
+    "MerchantOfferMixin",
+    "SolidBucketItemMixin"
+  ],
+  "client": ["client.GuiGraphicsExtractorMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

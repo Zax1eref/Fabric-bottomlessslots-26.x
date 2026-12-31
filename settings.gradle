@@ -10,4 +10,4 @@ pluginManagement {
 }
 
 // Should match your modid
-rootProject.name = 'endless-stacks'
+rootProject.name = 'bottomless-slots'

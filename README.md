@@ -1,4 +1,4 @@
-# Endless Stacks
+# Bottomless Slots
 
 A Fabric mod for Minecraft 26.3. One slot holds up to 1,000,000,000 of an item.
 

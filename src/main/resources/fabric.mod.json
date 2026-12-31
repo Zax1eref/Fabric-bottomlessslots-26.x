@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "endless-stacks",
   "version": "${version}",
-  "name": "Endless Stacks",
+  "name": "Bottomless Slots",
   "description": "One slot holds up to a billion of the same item.",
   "authors": ["Zax1eref"],
   "license": "CC0-1.0",
